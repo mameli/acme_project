@@ -1,0 +1,6 @@
+# Changes here will be overwritten by Copier
+_commit: v1.0.0
+_src_path: https://github.com/mameli/python_template.git
+github_username: mameli
+package_name: acme_project
+project_description: A python project
